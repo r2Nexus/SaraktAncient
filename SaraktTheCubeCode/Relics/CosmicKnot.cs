@@ -1,10 +1,14 @@
 ﻿using BaseLib.Utils;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
+using MegaCrit.Sts2.Core.Entities.Rngs;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.RelicPools;
+using MegaCrit.Sts2.Core.Runs;
 using SaraktTheCube.SaraktTheCubeCode.Enchantments;
 
 namespace SaraktTheCube.SaraktTheCubeCode.Relics;
@@ -18,10 +22,7 @@ public sealed class CosmicKnot : SaraktTheCubeRelic
 
     public override bool HasUponPickupEffect => true;
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips
-    {
-        get => HoverTipFactory.FromEnchantment<Entangled>();
-    }
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => HoverTipFactory.FromEnchantment<Entangled>();
 
     public override async Task AfterObtained()
     {
@@ -44,5 +45,39 @@ public sealed class CosmicKnot : SaraktTheCubeRelic
 
             CardCmd.Preview(card);
         }
+    }
+
+    public override bool TryModifyCardRewardOptionsLate(
+        Player player,
+        List<CardCreationResult> cardRewards,
+        CardCreationOptions options)
+    {
+        if (player != Owner)
+            return false;
+
+        Entangled canonicalEntangled = ModelDb.Enchantment<Entangled>();
+
+        List<CardCreationResult> validRewards = cardRewards
+            .Where(result => canonicalEntangled.CanEnchant(result.Card))
+            .ToList();
+
+        if (validRewards.Count == 0)
+            return false;
+
+        CardCreationResult? pickedReward = Owner.RunState.Rng.Niche
+            .NextItem(validRewards);
+
+        if (pickedReward == null)
+            return false;
+
+        CardModel card = Owner.RunState.CloneCard(pickedReward.Card);
+
+        CardCmd.Enchant<Entangled>(
+            card,
+            1m);
+
+        pickedReward.ModifyCard(card, this);
+
+        return true;
     }
 }

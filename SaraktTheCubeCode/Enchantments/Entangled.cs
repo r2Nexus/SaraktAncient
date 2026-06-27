@@ -12,8 +12,7 @@ public sealed class Entangled : SaraktTheCubeEnchantment
     {
         if (!base.CanEnchant(card))
             return false;
-
-        // I would not put this on X-cost cards unless tested.
+        
         if (card.EnergyCost.CostsX)
             return false;
 

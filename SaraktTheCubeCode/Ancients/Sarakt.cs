@@ -24,7 +24,8 @@ public class Sarakt : CustomAncientModel
         ],
         //Time pool
         [
-            AncientOption<TemporalCrown>()
+            AncientOption<TemporalCrown>(),
+            AncientOption<EchoShard>()
         ]
     );
     

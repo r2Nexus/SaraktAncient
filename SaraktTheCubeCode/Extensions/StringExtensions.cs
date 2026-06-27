@@ -37,4 +37,7 @@ public static class StringExtensions
     {
         return Path.Join(MainFile.ResPath, "images", "relics", "big", path);
     }
+    
+    public static string EnchantmentImagePath(this string fileName)
+        => $"res://SaraktTheCube/images/enchantments/{fileName}";
 }

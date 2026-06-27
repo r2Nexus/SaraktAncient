@@ -2,7 +2,7 @@
   "id": "SaraktTheCube",
   "name": "Sarakt The Cube",
   "author": "lovecMC",
-  "description": "Adds Sarakt, a custom Ancient model for Slay the Spire 2, using BaseLib.",
+  "description": "Adds Sarakt, a custom Ancient model for Slay the Spire 2, using BaseLib.\nEntangled icon by Erebus Blacklock",
   "version": "v0.0.0",
   "has_pck": true,
   "has_dll": true,

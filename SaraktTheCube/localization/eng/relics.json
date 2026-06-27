@@ -14,5 +14,9 @@
 
   "SARAKTTHECUBE-PRISMATIC_SHELL.description": "#Whenever you fully *Block an attack, gain *Refraction equal to half the *Blocked damage.",
   "SARAKTTHECUBE-PRISMATIC_SHELL.flavor": "[red]Placeholder Text[/red]",
-  "SARAKTTHECUBE-PRISMATIC_SHELL.title": "Prismatic Shell"
+  "SARAKTTHECUBE-PRISMATIC_SHELL.title": "Prismatic Shell",
+
+  "SARAKTTHECUBE-COSMIC_KNOT.description": "",
+  "SARAKTTHECUBE-COSMIC_KNOT.flavor": "",
+  "SARAKTTHECUBE-COSMIC_KNOT.title": "Cosmic Knot"
 }

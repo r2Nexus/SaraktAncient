@@ -1,0 +1,14 @@
+{
+  "SARAKTTHECUBE-GRAVITY_LENS.description": "#Every 4 Attacks you play, apply [blue]{CollapsePower}[/blue] *Collapse to a random enemy.",
+  "SARAKTTHECUBE-GRAVITY_LENS.flavor": "[red]All things converge towards perfection.\nUsually toward me.[/red]",
+  "SARAKTTHECUBE-GRAVITY_LENS.title": "Gravity Lens",
+
+
+  "SARAKTTHECUBE-TEMPORAL_CROWN.description": "#Whenever you draw a card, gain [blue]{TemporalPower}[/blue] *Temporal.",
+  "SARAKTTHECUBE-TEMPORAL_CROWN.flavor": "[red]You may have this.\nI shall craft a bigger one.[/red]",
+  "SARAKTTHECUBE-TEMPORAL_CROWN.title": "Temporal Crown",
+
+  "SARAKTTHECUBE-SHINY_CUBE.description": "#Upon pickup, add [blue]1[/blue] *Perfected *Form to your *Deck.",
+  "SARAKTTHECUBE-SHINY_CUBE.flavor": "[red]Perfect in every way.\nJust like me.[/red]",
+  "SARAKTTHECUBE-SHINY_CUBE.title": "Shiny Cube"
+}

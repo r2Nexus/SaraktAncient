@@ -1,0 +1,13 @@
+{
+  "SARAKTTHECUBE-PERFECTION_POWER.description": "At the start of your turn, gain [blue]{VigorAmount}[/blue] [gold]Vigor[/gold] for each unique [gold]Buff[/gold] you have.",
+  "SARAKTTHECUBE-PERFECTION_POWER.smartDescription": "At the start of your turn, gain [blue]{VigorAmount}[/blue] [gold]Vigor[/gold] for each unique [gold]Buff[/gold] you have.",
+  "SARAKTTHECUBE-PERFECTION_POWER.title": "Perfection",
+
+  "SARAKTTHECUBE-COLLAPSE_POWER.description": "The first Attack each turn deals additional damage.",
+  "SARAKTTHECUBE-COLLAPSE_POWER.smartDescription": "The first Attack each turn deals [blue]{Amount}[/blue] additional damage.",
+  "SARAKTTHECUBE-COLLAPSE_POWER.title": "Collapse",
+
+  "SARAKTTHECUBE-TEMPORAL_POWER.description": "#If this exceeds an enemy's HP, lose all *Temporal and deal that much damage to that enemy.",
+  "SARAKTTHECUBE-TEMPORAL_POWER.smartDescription": "#If this exceeds an enemy's HP, lose all *Temporal and and deal [blue]{Amount}[/blue] damage to that enemy",
+  "SARAKTTHECUBE-TEMPORAL_POWER.title": "Temporal"
+}

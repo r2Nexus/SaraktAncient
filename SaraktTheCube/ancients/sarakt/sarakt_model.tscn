@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://ydfxeqxqsci2"]
+
+[ext_resource type="PackedScene" uid="uid://cwqwfey2v0rsg" path="res://SaraktTheCube/ancients/sarakt/sarakt_model.glb" id="1_o2j2i"]
+[ext_resource type="Shader" uid="uid://w4pfhsy74316" path="res://SaraktTheCube/ancients/sarakt/sarakt_green_screen.gdshader" id="2_jo1mq"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h27jc"]
+render_priority = 0
+shader = ExtResource("2_jo1mq")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jo1mq"]
+shading_mode = 0
+albedo_color = Color(0.8, 0.35686275, 1, 1)
+
+[node name="sarakt_model" instance=ExtResource("1_o2j2i")]
+
+[node name="SpaceShell" parent="Root" index="2"]
+surface_material_override/0 = SubResource("ShaderMaterial_h27jc")
+
+[node name="SpaceShellOutline" parent="." index="1"]
+surface_material_override/0 = SubResource("StandardMaterial3D_jo1mq")
+
+[node name="AnimationPlayer" parent="." index="2"]
+autoplay = "Idle"
+speed_scale = 0.3

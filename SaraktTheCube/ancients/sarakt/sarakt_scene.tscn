@@ -1,0 +1,144 @@
+[gd_scene load_steps=14 format=3 uid="uid://vxooqaxijtwc"]
+
+[ext_resource type="Texture2D" uid="uid://5gajq77bslfi" path="res://SaraktTheCube/ancients/sarakt/360_F_719269705_L0sglwWqLgB5qs8zM0X4geXGCimf57el.jpg" id="1_ok25k"]
+[ext_resource type="Shader" uid="uid://bhki5jt0r22ko" path="res://SaraktTheCube/vfx/space_greenscreen.gdshader" id="2_37cxt"]
+[ext_resource type="PackedScene" uid="uid://ydfxeqxqsci2" path="res://SaraktTheCube/ancients/sarakt/sarakt_model.tscn" id="3_41oti"]
+[ext_resource type="PackedScene" uid="uid://b8u63avkntbq8" path="res://SaraktTheCube/vfx/space_effect.tscn" id="4_thboq"]
+[ext_resource type="Material" uid="uid://bvq1p3abn6deg" path="res://SaraktTheCube/ancients/sarakt/GreenScreenParticles.tres" id="5_37cxt"]
+[ext_resource type="Texture2D" uid="uid://bbncq8qjudpt7" path="res://SaraktTheCube/images/vfx/sparkle_shapes.png" id="6_iypd3"]
+[ext_resource type="Material" uid="uid://bf5p2w5ipi5uw" path="res://SaraktTheCube/ancients/sarakt/OutlineParticles.tres" id="7_iypd3"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_iypd3"]
+viewport_path = NodePath("SubViewportContainer/SubViewport/SpaceEffect/SubViewport")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_cyors"]
+resource_local_to_scene = true
+shader = ExtResource("2_37cxt")
+shader_parameter/space_tex = SubResource("ViewportTexture_iypd3")
+shader_parameter/key_threshold = 0.1
+shader_parameter/key_softness = 0.1
+shader_parameter/space_scale = 1.5
+shader_parameter/space_scroll = Vector2(0, 0)
+shader_parameter/space_offset = Vector2(0, 0)
+shader_parameter/screen_space = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rrcw3"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+albedo_color = Color(0, 1, 0, 1)
+albedo_texture = ExtResource("6_iypd3")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 3
+particles_anim_v_frames = 3
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_37cxt"]
+material = SubResource("StandardMaterial3D_rrcw3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iypd3"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0.8, 0.35686275, 1, 1)
+albedo_texture = ExtResource("6_iypd3")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 3
+particles_anim_v_frames = 3
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_rrcw3"]
+material = SubResource("StandardMaterial3D_iypd3")
+
+[node name="SaraktScene" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -332.0
+offset_top = -62.0
+offset_right = 2250.0
+offset_bottom = 1159.0
+texture = ExtResource("1_ok25k")
+
+[node name="ColorRect" type="ColorRect" parent="Background"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.22745098, 0.101960786, 0.011764706, 0.39215687)
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="."]
+material = SubResource("ShaderMaterial_cyors")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -413.0
+offset_top = -132.0
+offset_right = 2087.0
+offset_bottom = 1068.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.1, 1.1)
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer"]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(2500, 1200)
+render_target_update_mode = 4
+
+[node name="SpaceEffect" parent="SubViewportContainer/SubViewport" instance=ExtResource("4_thboq")]
+script = null
+
+[node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4355806, 7.474088)
+projection = 1
+current = true
+size = 12.0
+
+[node name="sarakt_model" parent="SubViewportContainer/SubViewport" instance=ExtResource("3_41oti")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="SubViewportContainer/SubViewport/sarakt_model"]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -6.3935875e-07, 0, 7.3134117)
+amount = 26
+lifetime = 6.0
+speed_scale = 0.3
+use_fixed_seed = true
+seed = 123123123
+fixed_fps = 120
+local_coords = true
+process_material = ExtResource("5_37cxt")
+draw_pass_1 = SubResource("QuadMesh_37cxt")
+
+[node name="GPUParticles3D2" type="GPUParticles3D" parent="SubViewportContainer/SubViewport/sarakt_model"]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -7.4292984e-07, 0, 8.498127)
+amount = 26
+lifetime = 6.0
+speed_scale = 0.3
+use_fixed_seed = true
+seed = 123123123
+fixed_fps = 120
+local_coords = true
+process_material = ExtResource("7_iypd3")
+draw_pass_1 = SubResource("QuadMesh_rrcw3")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="SubViewportContainer/SubViewport"]
+transform = Transform3D(1, 0, 0, 0, 0.40124452, 0.915971, 0, -0.915971, 0.40124452, 0, 7.214265, 6.184452)
+light_color = Color(0.93416643, 0.0007313949, 0.93835783, 1)
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="SubViewportContainer/SubViewport"]
+transform = Transform3D(-0.8883209, -0.33755517, -0.31135598, 0, -0.6780057, 0.73505676, -0.45922327, 0.65296626, 0.60228664, -4.3489313, 6.225602, 2.0578718)
+light_color = Color(0.08627451, 0.05490196, 0.7647059, 1)
+
+[node name="DirectionalLight3D3" type="DirectionalLight3D" parent="SubViewportContainer/SubViewport"]
+transform = Transform3D(0.54843915, -0.76592606, 0.3355168, 0.6583516, 0.14813109, -0.7379907, 0.5155459, 0.62563103, 0.58548963, 4.5242653, 7.214265, 6.184452)
+light_color = Color(0.91316307, 0.4060138, 0.18578342, 1)
+
+[editable path="SubViewportContainer/SubViewport/SpaceEffect"]

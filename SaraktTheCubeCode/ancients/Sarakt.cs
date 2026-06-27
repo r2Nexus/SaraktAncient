@@ -1,0 +1,37 @@
+﻿using BaseLib.Abstracts;
+using BaseLib.Extensions;
+using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.Relics;
+using SaraktTheCube.SaraktTheCubeCode.Relics;
+
+namespace SaraktTheCube.SaraktTheCubeCode.ancients;
+
+
+public class Sarakt : CustomAncientModel
+{
+    protected override OptionPools MakeOptionPools => new OptionPools(
+        
+        //Form pool
+        [
+            AncientOption<ShinyCube>(),
+        ],
+        //Space pool
+        [
+            AncientOption<GravityLens>()
+        ],
+        //Time pool
+        [
+            AncientOption<TemporalCrown>()
+        ]
+    );
+    
+    public override bool IsValidForAct(ActModel act)
+    {
+        return act.ActNumber() == 2;
+    }
+
+    public override string? CustomScenePath => "res://SaraktTheCube/ancients/sarakt/sarakt_scene.tscn";
+    public override string? CustomRunHistoryIconPath => "res://SaraktTheCube/images/powers/power.png";
+    public override string? CustomRunHistoryIconOutlinePath => "res://SaraktTheCube/images/powers/power.png";
+}

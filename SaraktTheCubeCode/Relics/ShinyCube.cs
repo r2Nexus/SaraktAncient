@@ -1,0 +1,32 @@
+﻿using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Relics;
+using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.RelicPools;
+using SaraktTheCube.SaraktTheCubeCode.Cards;
+
+namespace SaraktTheCube.SaraktTheCubeCode.Relics;
+
+[Pool(typeof(SharedRelicPool))]
+public sealed class ShinyCube : SaraktTheCubeRelic
+{
+    public override RelicRarity Rarity => RelicRarity.Ancient;
+
+    public override async Task AfterObtained()
+    {
+        CardModel cardTemplate = ModelDb.Card<PerfectedForm>();
+
+        CardModel card = Owner.RunState.CreateCard(
+            cardTemplate,
+            Owner);
+
+        var addResult = await CardPileCmd.Add(
+            card,
+            PileType.Deck);
+
+        CardCmd.PreviewCardPileAdd(
+            addResult,
+            2f);
+    }
+}

@@ -1,0 +1,154 @@
+[gd_scene load_steps=17 format=3 uid="uid://djjmcudxer6vx"]
+
+[ext_resource type="Shader" uid="uid://dvvbmymfmudlh" path="res://SaraktTheCube/vfx/space/Space/space_layer_mix.gdshader" id="1_glq6w"]
+[ext_resource type="Texture2D" uid="uid://c463dxly2mhva" path="res://SaraktTheCube/vfx/space/Space/NebulaBack.PNG" id="1_k4ysd"]
+[ext_resource type="Texture2D" uid="uid://dmgiqlnkwj10u" path="res://SaraktTheCube/vfx/space/Space/NebulaFront.PNG" id="2_j88ml"]
+[ext_resource type="Texture2D" uid="uid://cpfh1hfo1sn1s" path="res://SaraktTheCube/vfx/space/Space/StarsLarge.PNG" id="3_k4ysd"]
+[ext_resource type="Texture2D" uid="uid://defy4qlb12juq" path="res://SaraktTheCube/vfx/space/Space/StarsSmall.PNG" id="4_glq6w"]
+[ext_resource type="Shader" uid="uid://do3sxht7pmqx0" path="res://SaraktTheCube/vfx/space/Space/space_layer_add.gdshader" id="4_m84bg"]
+[ext_resource type="Texture2D" uid="uid://odx1l3lqvley" path="res://SaraktTheCube/vfx/space/Space/Dust.PNG" id="5_m84bg"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_manfu"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_m84bg"]
+shader = ExtResource("1_glq6w")
+shader_parameter/layer_tex = ExtResource("1_k4ysd")
+shader_parameter/tile_scale = 1.0
+shader_parameter/scroll_speed = Vector2(0.02, 0)
+shader_parameter/parallax_offset = Vector2(0, 0)
+shader_parameter/parallax_strength = 1.0
+shader_parameter/brightness = 1.0
+shader_parameter/alpha = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_manfu"]
+shader = ExtResource("1_glq6w")
+shader_parameter/layer_tex = ExtResource("2_j88ml")
+shader_parameter/tile_scale = 1.0
+shader_parameter/scroll_speed = Vector2(0.05, 0.03)
+shader_parameter/parallax_offset = Vector2(0, 0)
+shader_parameter/parallax_strength = 1.0
+shader_parameter/brightness = 1.0
+shader_parameter/alpha = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vuhfd"]
+shader = ExtResource("4_m84bg")
+shader_parameter/layer_tex = ExtResource("3_k4ysd")
+shader_parameter/tile_scale = 1.0
+shader_parameter/scroll_speed = Vector2(0.06, 0.01)
+shader_parameter/parallax_offset = Vector2(0, 0)
+shader_parameter/parallax_strength = 1.0
+shader_parameter/brightness = 1.0
+shader_parameter/alpha = 0.5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4i76c"]
+shader = ExtResource("1_glq6w")
+shader_parameter/layer_tex = ExtResource("4_glq6w")
+shader_parameter/tile_scale = 1.0
+shader_parameter/scroll_speed = Vector2(0.07, 0.08)
+shader_parameter/parallax_offset = Vector2(0, 0)
+shader_parameter/parallax_strength = 1.0
+shader_parameter/brightness = 1.0
+shader_parameter/alpha = 1.0
+
+[sub_resource type="Curve" id="Curve_k4ysd"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.10332103, 1), -13.31546, -13.31546, 0, 0, Vector2(0.24354243, 0), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_glq6w"]
+curve = SubResource("Curve_k4ysd")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_k4ysd"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(500, 500, 1)
+gravity = Vector3(0, 0, 0)
+scale_min = 0.5
+scale_max = 3.0
+alpha_curve = SubResource("CurveTexture_glq6w")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_48w3f"]
+shader = ExtResource("1_glq6w")
+shader_parameter/layer_tex = ExtResource("5_m84bg")
+shader_parameter/tile_scale = 1.0
+shader_parameter/scroll_speed = Vector2(-0.1, -0.2)
+shader_parameter/parallax_offset = Vector2(0, 0)
+shader_parameter/parallax_strength = 1.0
+shader_parameter/brightness = 1.0
+shader_parameter/alpha = 1.0
+
+[node name="SpaceScene" type="Control"]
+custom_minimum_size = Vector2(1024, 1024)
+layout_mode = 3
+anchors_preset = 0
+offset_top = 1.0
+offset_right = 1024.0
+offset_bottom = 1025.0
+
+[node name="Background Color" type="ColorRect" parent="."]
+material = SubResource("CanvasItemMaterial_manfu")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.056021944, 0.1396636, 1)
+
+[node name="Nebula Back" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_m84bg")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_k4ysd")
+
+[node name="Nebula Front" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_manfu")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_j88ml")
+
+[node name="Stars Large" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_vuhfd")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_k4ysd")
+
+[node name="Stars Small" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_4i76c")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_glq6w")
+
+[node name="Flicker Particles" type="GPUParticles2D" parent="."]
+position = Vector2(515, 517)
+amount = 3
+texture = ExtResource("4_glq6w")
+lifetime = 3.0
+process_material = SubResource("ParticleProcessMaterial_k4ysd")
+
+[node name="Dust" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_48w3f")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_m84bg")

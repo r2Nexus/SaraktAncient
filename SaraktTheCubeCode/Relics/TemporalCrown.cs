@@ -43,7 +43,7 @@ public sealed class TemporalCrown : SaraktTheCubeRelic
         await CommonActions.Apply<TemporalPower>(
             choiceContext,
             Owner.Creature,
-            this);
+            this, true);
 
         await TryConsumeTemporal(choiceContext);
     }

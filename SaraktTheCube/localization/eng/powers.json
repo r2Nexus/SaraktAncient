@@ -9,5 +9,9 @@
 
   "SARAKTTHECUBE-TEMPORAL_POWER.description": "#If this exceeds an enemy's HP, lose all *Temporal and deal that much damage to that enemy.",
   "SARAKTTHECUBE-TEMPORAL_POWER.smartDescription": "#If this exceeds an enemy's HP, lose all *Temporal and and deal [blue]{Amount}[/blue] damage to that enemy",
-  "SARAKTTHECUBE-TEMPORAL_POWER.title": "Temporal"
+  "SARAKTTHECUBE-TEMPORAL_POWER.title": "Temporal",
+
+  "SARAKTTHECUBE-REFRACTION_POWER.description": "When you take *Unblocked attack damage, spend ALL *Refraction to deal that much damage to the attacker.",
+  "SARAKTTHECUBE-REFRACTION_POWER.smartDescription": "When you take *Unblocked attack damage, spend ALL *Refraction to deal [blue]{Amount}[/blue] damage to the attacker.",
+  "SARAKTTHECUBE-REFRACTION_POWER.title": "Refraction"
 }

@@ -15,6 +15,7 @@ public class Sarakt : CustomAncientModel
         //Form pool
         [
             AncientOption<ShinyCube>(),
+            AncientOption<PrismaticShell>()
         ],
         //Space pool
         [

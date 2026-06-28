@@ -22,5 +22,13 @@
 
   "SARAKTTHECUBE-ECHO_SHARD.description": "#The first *Attack you play each turn is replayed at the end of your turn against a random enemy.",
   "SARAKTTHECUBE-ECHO_SHARD.flavor": "[red]A perfect action deserves repetition.\nPreferably applause as well.[/red]",
-  "SARAKTTHECUBE-ECHO_SHARD.title": "Echo Shard"
+  "SARAKTTHECUBE-ECHO_SHARD.title": "Echo Shard",
+
+  "SARAKTTHECUBE-TEMPORAL_ANCHOR.description": "#Upon pickup, add [blue]1[/blue] *Timewarp *Keystone to your *Deck.",
+  "SARAKTTHECUBE-TEMPORAL_ANCHOR.flavor": "[red][/red]",
+  "SARAKTTHECUBE-TEMPORAL_ANCHOR.title": "Temporal Anchor",
+
+  "SARAKTTHECUBE-STAR_SEED.description": "",
+  "SARAKTTHECUBE-STAR_SEED.flavor": "",
+  "SARAKTTHECUBE-STAR_SEED.title": "Cosmic Seed"
 }

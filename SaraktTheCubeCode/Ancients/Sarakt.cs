@@ -15,17 +15,20 @@ public class Sarakt : CustomAncientModel
         //Form pool
         [
             AncientOption<ShinyCube>(),
-            AncientOption<PrismaticShell>()
+            AncientOption<PrismaticShell>(),
+            AncientOption<StarSeed>()
         ],
         //Space pool
         [
             AncientOption<CosmicKnot>(),
-            AncientOption<GravityLens>()
+            AncientOption<GravityLens>(),
+
         ],
         //Time pool
         [
             AncientOption<TemporalCrown>(),
-            AncientOption<EchoShard>()
+            AncientOption<EchoShard>(),
+            AncientOption<TemporalAnchor>()
         ]
     );
     

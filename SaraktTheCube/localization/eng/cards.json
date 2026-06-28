@@ -1,4 +1,7 @@
 {
   "SARAKTTHECUBE-PERFECTED_FORM.description": "#At the start of your turn, gain {PerfectionPower:diff()} *Vigor for each unique *Buff you have.",
-  "SARAKTTHECUBE-PERFECTED_FORM.title": "Perfected Form"
+  "SARAKTTHECUBE-PERFECTED_FORM.title": "Perfected Form",
+
+  "SARAKTTHECUBE-TIMEWARP_KEYSTONE.description": "#Save the state of your\n*Hand, *Draw *Pile and *Discard *Pile.\nPlay this again to restore it.\n*Exhaustive {Exhaustive:diff()}.",
+  "SARAKTTHECUBE-TIMEWARP_KEYSTONE.title": "Timewarp Keystone"
 }

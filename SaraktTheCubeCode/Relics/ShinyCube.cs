@@ -2,6 +2,7 @@
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Relics;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.RelicPools;
 using SaraktTheCube.SaraktTheCubeCode.Cards;
@@ -12,7 +13,11 @@ namespace SaraktTheCube.SaraktTheCubeCode.Relics;
 public sealed class ShinyCube : SaraktTheCubeRelic
 {
     public override RelicRarity Rarity => RelicRarity.Ancient;
-
+    
+    protected override IEnumerable<IHoverTip> ExtraHoverTips =>
+    [
+        HoverTipFactory.FromCard<PerfectedForm>()
+    ];
     public override async Task AfterObtained()
     {
         CardModel cardTemplate = ModelDb.Card<PerfectedForm>();

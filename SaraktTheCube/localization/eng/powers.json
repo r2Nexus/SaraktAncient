@@ -1,6 +1,6 @@
 {
-  "SARAKTTHECUBE-PERFECTION_POWER.description": "At the start of your turn, gain [blue]{VigorAmount}[/blue] [gold]Vigor[/gold] for each unique [gold]Buff[/gold] you have.",
-  "SARAKTTHECUBE-PERFECTION_POWER.smartDescription": "At the start of your turn, gain [blue]{VigorAmount}[/blue] [gold]Vigor[/gold] for each unique [gold]Buff[/gold] you have.",
+  "SARAKTTHECUBE-PERFECTION_POWER.description": "At the start of your turn, gain [blue]{VigorAmount:diff()}[/blue] [gold]Vigor[/gold] for each unique [gold]Buff[/gold] you have.",
+  "SARAKTTHECUBE-PERFECTION_POWER.smartDescription": "At the start of your turn, gain [blue]{VigorAmount:diff()}[/blue] [gold]Vigor[/gold] for each unique [gold]Buff[/gold] you have.",
   "SARAKTTHECUBE-PERFECTION_POWER.title": "Perfection",
 
   "SARAKTTHECUBE-COLLAPSE_POWER.description": "The first Attack each turn deals additional damage.",

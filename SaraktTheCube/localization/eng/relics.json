@@ -28,7 +28,7 @@
   "SARAKTTHECUBE-TEMPORAL_ANCHOR.flavor": "[red][/red]",
   "SARAKTTHECUBE-TEMPORAL_ANCHOR.title": "Temporal Anchor",
 
-  "SARAKTTHECUBE-STAR_SEED.description": "",
+  "SARAKTTHECUBE-STAR_SEED.description": "#Upon pickup, choose up to [blue]4[/blue] cards in your *Deck. Enchant them with *Dormant.",
   "SARAKTTHECUBE-STAR_SEED.flavor": "",
   "SARAKTTHECUBE-STAR_SEED.title": "Cosmic Seed"
 }

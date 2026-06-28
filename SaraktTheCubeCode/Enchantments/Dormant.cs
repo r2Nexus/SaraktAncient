@@ -7,6 +7,8 @@ namespace SaraktTheCube.SaraktTheCubeCode.Enchantments;
 
 public sealed class Dormant : SaraktTheCubeEnchantment
 {
+    public override bool HasExtraCardText => true;
+    
     public override bool CanEnchant(CardModel card)
     {
         if (!base.CanEnchant(card))
@@ -27,42 +29,42 @@ public sealed class Dormant : SaraktTheCubeEnchantment
     protected override void OnEnchant()
     {
         Card.AddKeyword(CardKeyword.Retain);
-        RefreshDormantLock(Card);
     }
 
-    public override Task AfterPlayerTurnStart(
+    public override Task BeforeFlush(
         PlayerChoiceContext choiceContext,
         Player player)
     {
         if (!HasCard || Card.Owner != player)
             return Task.CompletedTask;
 
-        ReduceCostThisCombat(Card);
-        RefreshDormantLock(Card);
+        if (Card.Pile?.Type != PileType.Hand)
+            return Task.CompletedTask;
+
+        ReduceCostUntilPlayed(Card);
 
         return Task.CompletedTask;
     }
 
-    private static void ReduceCostThisCombat(CardModel card)
+    public override bool TryModifyKeywordsInCombat(
+        CardModel card,
+        ISet<CardKeyword> keywords)
     {
-        int currentCost = card.EnergyCost.GetWithModifiers(CostModifiers.Local);
+        if (!HasCard || card != Card)
+            return false;
 
-        if (currentCost <= 0)
-            return;
+        if (card.EnergyCost.GetWithModifiers(CostModifiers.All) <= 0)
+            return false;
 
-        card.EnergyCost.SetThisCombat(currentCost - 1);
+        keywords.Add(CardKeyword.Unplayable);
+        return true;
     }
 
-    private static void RefreshDormantLock(CardModel card)
+    private static void ReduceCostUntilPlayed(CardModel card)
     {
-        int currentCost = card.EnergyCost.GetWithModifiers(CostModifiers.Local);
+        card.EnergyCost.AddUntilPlayed(-1,true);
 
-        if (currentCost > 0)
-        {
-            card.AddKeyword(CardKeyword.Unplayable);
-            return;
-        }
-
-        card.RemoveKeyword(CardKeyword.Unplayable);
+        card.InvokeEnergyCostChanged();
+        card.InvokeExecutionFinished();
     }
 }

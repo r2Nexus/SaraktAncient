@@ -22,7 +22,7 @@ public class Sarakt : CustomAncientModel
         [
             AncientOption<CosmicKnot>(),
             AncientOption<GravityLens>(),
-
+            
         ],
         //Time pool
         [

@@ -78,19 +78,19 @@ public sealed class TemporalCrown : SaraktTheCubeRelic
 
         Flash();
 
+        await CreatureCmd.Damage(
+            choiceContext,
+            target,
+            temporalAmount,
+            ValueProp.Unblockable | ValueProp.Unpowered,
+            null,
+            null);
+        
         await PowerCmd.ModifyAmount(
             choiceContext,
             temporal,
             -temporalAmount,
             null,
-            null);
-
-        await CreatureCmd.Damage(
-            choiceContext,
-            target,
-            target.CurrentHp,
-            ValueProp.Unblockable | ValueProp.Unpowered,
-            Owner.Creature,
             null);
     }
 

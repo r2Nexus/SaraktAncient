@@ -31,7 +31,7 @@ public sealed class RefractionPower : SaraktTheCubePower
         if (!isOwnerReceivingDamage || !isEnemyDealer || !isAttackDamage || !tookUnblockedDamage)
             return;
 
-        int damageToDeal = Amount;
+        decimal damageToDeal = Amount;
 
         if (damageToDeal <= 0)
             return;
@@ -50,7 +50,7 @@ public sealed class RefractionPower : SaraktTheCubePower
             dealer!,
             damageToDeal,
             ValueProp.Unpowered | ValueProp.SkipHurtAnim,
-            Owner,
+            null,
             null);
     }
 }

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmkjwgge3rwqv"
-path="res://.godot/imported/thorslotsdal-space-2901400.jpg-a1582e70cda0fac5afc43030da856e68.ctex"
+uid="uid://ktwdqmlxyrul"
+path="res://.godot/imported/sarakt_icon.png-2cd3e634980a974e94f19ed274e82c05.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://SaraktTheCube/ancients/sarakt/thorslotsdal-space-2901400.jpg"
-dest_files=["res://.godot/imported/thorslotsdal-space-2901400.jpg-a1582e70cda0fac5afc43030da856e68.ctex"]
+source_file="res://SaraktTheCube/ancients/sarakt/sarakt_icon.png"
+dest_files=["res://.godot/imported/sarakt_icon.png-2cd3e634980a974e94f19ed274e82c05.ctex"]
 
 [params]
 

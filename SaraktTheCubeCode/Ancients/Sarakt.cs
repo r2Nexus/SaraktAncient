@@ -40,4 +40,7 @@ public class Sarakt : CustomAncientModel
     public override string? CustomScenePath => "res://SaraktTheCube/ancients/sarakt/sarakt_scene.tscn";
     public override string? CustomRunHistoryIconPath => "res://SaraktTheCube/ancients/sarakt/sarakt_icon.png";
     public override string? CustomRunHistoryIconOutlinePath => "res://SaraktTheCube/ancients/sarakt/sarakt_icon_outline.png";
+
+    public override string? CustomMapIconPath => "res://SaraktTheCube/ancients/sarakt/sarakt_node.png";
+    public override string? CustomMapIconOutlinePath => "res://SaraktTheCube/ancients/sarakt/sarakt_node_outline.png";
 }

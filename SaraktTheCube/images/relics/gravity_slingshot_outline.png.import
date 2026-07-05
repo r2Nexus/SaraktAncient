@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5gajq77bslfi"
-path="res://.godot/imported/360_F_719269705_L0sglwWqLgB5qs8zM0X4geXGCimf57el.jpg-9122d23a62a413bc13c625ffd9f49e6a.ctex"
+uid="uid://dawdip1pb845l"
+path="res://.godot/imported/gravity_slingshot_outline.png-1f84316ed8c903b5adbe2a182bc658bd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://SaraktTheCube/ancients/sarakt/360_F_719269705_L0sglwWqLgB5qs8zM0X4geXGCimf57el.jpg"
-dest_files=["res://.godot/imported/360_F_719269705_L0sglwWqLgB5qs8zM0X4geXGCimf57el.jpg-9122d23a62a413bc13c625ffd9f49e6a.ctex"]
+source_file="res://SaraktTheCube/images/relics/gravity_slingshot_outline.png"
+dest_files=["res://.godot/imported/gravity_slingshot_outline.png-1f84316ed8c903b5adbe2a182bc658bd.ctex"]
 
 [params]
 

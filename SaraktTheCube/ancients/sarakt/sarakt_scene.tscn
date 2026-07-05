@@ -1,12 +1,43 @@
-[gd_scene load_steps=14 format=3 uid="uid://vxooqaxijtwc"]
+[gd_scene load_steps=20 format=3 uid="uid://vxooqaxijtwc"]
 
-[ext_resource type="Texture2D" uid="uid://5gajq77bslfi" path="res://SaraktTheCube/ancients/sarakt/360_F_719269705_L0sglwWqLgB5qs8zM0X4geXGCimf57el.jpg" id="1_ok25k"]
+[ext_resource type="Texture2D" uid="uid://b50fr0bi74ety" path="res://SaraktTheCube/ancients/sarakt/Back.PNG" id="1_rrcw3"]
 [ext_resource type="Shader" uid="uid://bhki5jt0r22ko" path="res://SaraktTheCube/vfx/space_greenscreen.gdshader" id="2_37cxt"]
+[ext_resource type="Texture2D" uid="uid://gmqahtksmdky" path="res://SaraktTheCube/ancients/sarakt/Front.PNG" id="2_thboq"]
+[ext_resource type="Texture2D" uid="uid://ck3l326qesqvr" path="res://SaraktTheCube/ancients/sarakt/fog.png" id="2_vvag7"]
 [ext_resource type="PackedScene" uid="uid://ydfxeqxqsci2" path="res://SaraktTheCube/ancients/sarakt/sarakt_model.tscn" id="3_41oti"]
 [ext_resource type="PackedScene" uid="uid://b8u63avkntbq8" path="res://SaraktTheCube/vfx/space_effect.tscn" id="4_thboq"]
 [ext_resource type="Material" uid="uid://bvq1p3abn6deg" path="res://SaraktTheCube/ancients/sarakt/GreenScreenParticles.tres" id="5_37cxt"]
 [ext_resource type="Texture2D" uid="uid://bbncq8qjudpt7" path="res://SaraktTheCube/images/vfx/sparkle_shapes.png" id="6_iypd3"]
 [ext_resource type="Material" uid="uid://bf5p2w5ipi5uw" path="res://SaraktTheCube/ancients/sarakt/OutlineParticles.tres" id="7_iypd3"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_thboq"]
+blend_mode = 1
+
+[sub_resource type="Curve" id="Curve_oie5d"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.09594095, 0.92024535), 0.0, 0.0, 0, 0, Vector2(0.505535, 0.6909509), 0.0, 0.0, 0, 0, Vector2(1, 0.7208589), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_34f7q"]
+curve = SubResource("Curve_oie5d")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_n5clc"]
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(-150, 70, 0)
+emission_shape_scale = Vector3(0.2, 50, 0)
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+angle_min = -720.0
+angle_max = 720.0
+spread = 5.0
+initial_velocity_min = 40.0
+initial_velocity_max = 90.0
+angular_velocity_min = -30.000015
+angular_velocity_max = 14.999984
+gravity = Vector3(0, 0, 0)
+scale_min = 0.5
+scale_max = 1.1999999
+color = Color(0.7619179, 0.44254726, 0.6436703, 1)
+alpha_curve = SubResource("CurveTexture_34f7q")
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_iypd3"]
 viewport_path = NodePath("SubViewportContainer/SubViewport/SpaceEffect/SubViewport")
@@ -62,16 +93,25 @@ offset_left = -332.0
 offset_top = -62.0
 offset_right = 2250.0
 offset_bottom = 1159.0
-texture = ExtResource("1_ok25k")
+texture = ExtResource("1_rrcw3")
 
-[node name="ColorRect" type="ColorRect" parent="Background"]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="Background"]
+material = SubResource("CanvasItemMaterial_thboq")
+position = Vector2(1335, 592)
+scale = Vector2(12.56, 6.7999997)
+amount = 24
+texture = ExtResource("2_vvag7")
+lifetime = 6.0
+process_material = SubResource("ParticleProcessMaterial_n5clc")
+
+[node name="TextureRect" type="TextureRect" parent="Background"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.22745098, 0.101960786, 0.011764706, 0.39215687)
+texture = ExtResource("2_thboq")
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="."]
 material = SubResource("ShaderMaterial_cyors")
@@ -94,7 +134,6 @@ size = Vector2i(2500, 1200)
 render_target_update_mode = 4
 
 [node name="SpaceEffect" parent="SubViewportContainer/SubViewport" instance=ExtResource("4_thboq")]
-script = null
 
 [node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4355806, 7.474088)

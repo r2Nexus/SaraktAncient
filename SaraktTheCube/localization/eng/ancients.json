@@ -1,6 +1,48 @@
 {
-  "SARAKTTHECUBE-SARAKT.epithet": "the Placeholder title",
-  "SARAKTTHECUBE-SARAKT.talk.ANY.0-0r.ancient": "So we meet again!",
-  "SARAKTTHECUBE-SARAKT.talk.firstVisitEver.0-0.ancient": "Ah, an admirer!",
-  "SARAKTTHECUBE-SARAKT.title": "Sarakt"
+  "SARAKTTHECUBE-SARAKT.epithet": "Celestial Sovereign",
+  "SARAKTTHECUBE-SARAKT.title": "Sarakt",
+
+  "SARAKTTHECUBE-SARAKT.talk.ANY.0-0r.ancient": "So you were drawn to my beauty yet again?\nIf I were lesser, I'd think you only came for my gifts.",
+  "SARAKTTHECUBE-SARAKT.talk.ANY.1-0r.ancient": "Your awe is... satisfactory...\nTake this trinket as a memento of your admirership.",
+  "SARAKTTHECUBE-SARAKT.talk.ANY.2-0r.ancient": "Another visit? How flattering!",
+  "SARAKTTHECUBE-SARAKT.talk.ANY.3-0r.ancient": "I have prepared a gift.\nNaturally, it is magnificent.",
+  "SARAKTTHECUBE-SARAKT.talk.ANY.4-0r.ancient": "Your timing is acceptable.\nI was just admiring myself.",
+  "SARAKTTHECUBE-SARAKT.talk.ANY.5-0r.ancient": "Ah, you will make a fine messenger.\nDo send Orobas my regards.",
+
+  "SARAKTTHECUBE-SARAKT.talk.firstVisitEver.0-0.ancient": "Ah, an admirer!\nPlease, do stay however long you need to.",
+
+  "SARAKTTHECUBE-SARAKT.talk.IRONCLAD.0-0.ancient": "A flame that mistakes itself for a sun.\nAmbitious...",
+  "SARAKTTHECUBE-SARAKT.talk.IRONCLAD.0-0.next": "Threaten",
+  "SARAKTTHECUBE-SARAKT.talk.IRONCLAD.0-1.char": "[jitter]Kill...[/jitter]",
+  "SARAKTTHECUBE-SARAKT.talk.IRONCLAD.0-1.next": "Continue",
+  "SARAKTTHECUBE-SARAKT.talk.IRONCLAD.0-2.ancient": "Yes, yes. Such passion.\nTake this and burn slightly brighter.",
+  "SARAKTTHECUBE-SARAKT.talk.IRONCLAD.1-0r.ancient": "Your flame has quite the presence to it.\nPlease, do send Vakuu my best regards.",
+
+  "SARAKTTHECUBE-SARAKT.talk.SILENT.0-0.ancient": "Do not be embarrassed.\nMany are overwhelmed in my presence.",
+  "SARAKTTHECUBE-SARAKT.talk.SILENT.0-0.next": "Say Nothing",
+  "SARAKTTHECUBE-SARAKT.talk.SILENT.0-1.char": "...",
+  "SARAKTTHECUBE-SARAKT.talk.SILENT.0-1.next": "Continue",
+  "SARAKTTHECUBE-SARAKT.talk.SILENT.0-2.ancient": "Yes, yes. Awe often leaves mortals speechless.",
+  "SARAKTTHECUBE-SARAKT.talk.SILENT.1-0r.ancient": "Still awestruck?\nUnderstandable.",
+
+  "SARAKTTHECUBE-SARAKT.talk.DEFECT.0-0.ancient": "A construct surrounded by little moons.\nCharming.",
+  "SARAKTTHECUBE-SARAKT.talk.DEFECT.0-0.next": "Reply",
+  "SARAKTTHECUBE-SARAKT.talk.DEFECT.0-1.char": "[i][font_size=22]<curious beeping>[/font_size][/i]",
+  "SARAKTTHECUBE-SARAKT.talk.DEFECT.0-1.next": "Continue",
+  "SARAKTTHECUBE-SARAKT.talk.DEFECT.0-2.ancient": "No need to explain.\nAll lesser bodies orbit greater ones.",
+  "SARAKTTHECUBE-SARAKT.talk.DEFECT.1-0r.ancient": "A rather neat constellation you have there.",
+
+  "SARAKTTHECUBE-SARAKT.talk.NECROBINDER.0-0.ancient": "Vengeance, death, devotion...\nCrude materials, but workable.",
+  "SARAKTTHECUBE-SARAKT.talk.NECROBINDER.0-0.next": "Respond",
+  "SARAKTTHECUBE-SARAKT.talk.NECROBINDER.0-1.char": "I only need power.",
+  "SARAKTTHECUBE-SARAKT.talk.NECROBINDER.0-1.next": "Continue",
+  "SARAKTTHECUBE-SARAKT.talk.NECROBINDER.0-2.ancient": "Naturally.\nAnd all purpose is improved by my contribution.",
+  "SARAKTTHECUBE-SARAKT.talk.NECROBINDER.1-0r.ancient": "Your Hand grasps at eternity.\nMine simply owns it.",
+
+  "SARAKTTHECUBE-SARAKT.talk.REGENT.0-0.ancient": "Ah, my orange contemporary.\nSmaller, certainly, but spirited.",
+  "SARAKTTHECUBE-SARAKT.talk.REGENT.0-0.next": "Respond",
+  "SARAKTTHECUBE-SARAKT.talk.REGENT.0-1.char": "A fellow sovereign recognizes greatness!",
+  "SARAKTTHECUBE-SARAKT.talk.REGENT.0-1.next": "Continue",
+  "SARAKTTHECUBE-SARAKT.talk.REGENT.0-2.ancient": "Indeed.\nI shall permit this interpretation.",
+  "SARAKTTHECUBE-SARAKT.talk.REGENT.1-0r.ancient": "Orobas speaks highly of you.\nLoudly. Repeatedly."
 }

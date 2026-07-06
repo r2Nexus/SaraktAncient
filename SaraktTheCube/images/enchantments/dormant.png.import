@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bl7vpueh06ra8"
-path="res://.godot/imported/gravity_lense_outline.png-8d10c61cf75d698d8bc518587e3f4fb8.ctex"
+uid="uid://xsgifm1xlhx0"
+path="res://.godot/imported/dormant.png-ccbd04650e935e90e52c84c56795e30d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://SaraktTheCube/images/relics/gravity_lense_outline.png"
-dest_files=["res://.godot/imported/gravity_lense_outline.png-8d10c61cf75d698d8bc518587e3f4fb8.ctex"]
+source_file="res://SaraktTheCube/images/enchantments/dormant.png"
+dest_files=["res://.godot/imported/dormant.png-ccbd04650e935e90e52c84c56795e30d.ctex"]
 
 [params]
 

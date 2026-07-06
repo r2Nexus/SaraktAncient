@@ -4,6 +4,6 @@
   "SARAKTTHECUBE-ENTANGLED.extraCardText": "Costs [blue]1[/blue] less if you have another [gold]Entangled[/gold] card in hand.",
 
   "SARAKTTHECUBE-DORMANT.title": "Dormant",
-  "SARAKTTHECUBE-DORMANT.description": "#Gains *Retain.\nAt the end of your turn, while in *Hand, reduce its cost by [blue]1[/blue] until played.\n*Unplayable unless it costs 0.",
+  "SARAKTTHECUBE-DORMANT.description": "[gold]Retain[/gold].\nAt the end of your turn, while in [gold]Hand[/gold], reduce its cost by [blue]1[/blue] until played.\n[gold]Unplayable[/gold] unless it costs [blue]0[/blue].",
   "SARAKTTHECUBE-DORMANT.extraCardText": "Dormant."
 }

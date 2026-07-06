@@ -47,6 +47,7 @@ public sealed class GravitySlingshot : SaraktTheCubeRelic
 
         card.BaseReplayCount += ReplayAmount;
         CardCmd.Preview(card);
+        Flash();
 
         return playCount + ReplayAmount;
     }

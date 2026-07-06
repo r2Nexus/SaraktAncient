@@ -41,6 +41,13 @@
     </ItemGroup>
 
     <ItemGroup>
+        <Reference Include="LovecsVfxLib">
+            <HintPath>D:\SteamLibrary\steamapps\common\Slay the Spire 2\mods\LovecsVfxLib\LovecsVfxLib.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
         <Compile Remove="SaraktTheCube/**"/>
         <Compile Remove="materials/**"/>
         <Compile Remove="shaders/**"/>

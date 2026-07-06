@@ -1,4 +1,6 @@
-﻿using MegaCrit.Sts2.Core.Commands.Builders;
+﻿using Godot;
+using LovecsVfxLibCode.Vfx.Auras;
+using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
@@ -17,6 +19,38 @@ public sealed class CollapsePower : SaraktTheCubePower
 
     protected override object InitInternalData()
         => new Data();
+    
+    private const decimal AuraAmountCap = 30m;
+
+    public override Task AfterApplied(Creature? applier, CardModel? cardSource)
+    {
+        this.WithAura(LovecAuras.Guard)
+            .WithKey("SaraktTheCube:CollapsePower")
+            .Configure(aura =>
+            {
+                aura.UsePowerIcon();
+                aura.Set(VfxSlots.Tint, Colors.MediumPurple);
+                aura.SetParticleScale("iconScale", 0.45f);
+
+                aura.SetPowerAmountRange(
+                    AuraMin,
+                    AuraMax);
+            });
+
+        return base.AfterApplied(applier, cardSource);
+    }
+
+    private decimal AuraMin()
+    {
+        Data data = GetInternalData<Data>();
+        return data.UsedThisTurn ? Amount + 1m : 0m;
+    }
+
+    private decimal AuraMax()
+    {
+        Data data = GetInternalData<Data>();
+        return data.UsedThisTurn ? Amount + 2m : AuraAmountCap;
+    }
 
     public override async Task AfterPlayerTurnStartLate(PlayerChoiceContext choiceContext, Player player)
     {

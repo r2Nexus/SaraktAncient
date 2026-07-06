@@ -1,4 +1,5 @@
-﻿using BaseLib.Utils;
+﻿using BaseLib.Audio;
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -78,6 +79,12 @@ public sealed class TemporalCrown : SaraktTheCubeRelic
 
         Flash();
 
+        ModAudio.PlaySoundInRun(
+            "res://SaraktTheCube/sfx/temporal_bell.ogg",
+            volumeAdd: 8f,
+            pitchVariation: 0.04f,
+            basePitch: 1.00f);
+        
         await CreatureCmd.Damage(
             choiceContext,
             target,

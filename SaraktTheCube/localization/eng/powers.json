@@ -1,17 +1,17 @@
 {
-  "SARAKTTHECUBE-PERFECTION_POWER.description": "At the start of your turn, gain [blue]{VigorAmount:diff()}[/blue] [gold]Vigor[/gold] for each unique [gold]Buff[/gold] you have.",
-  "SARAKTTHECUBE-PERFECTION_POWER.smartDescription": "At the start of your turn, gain [blue]{VigorAmount:diff()}[/blue] [gold]Vigor[/gold] for each unique [gold]Buff[/gold] you have.",
+  "SARAKTTHECUBE-PERFECTION_POWER.description": "#At the start of your turn, gain [blue]{VigorAmount:diff()}[/blue] [gold]Vigor[/gold] for each unique [gold]Buff[/gold] you have.",
+  "SARAKTTHECUBE-PERFECTION_POWER.smartDescription": "#At the start of your turn, gain [blue]{VigorAmount:diff()}[/blue] [gold]Vigor[/gold] for each unique [gold]Buff[/gold] you have.",
   "SARAKTTHECUBE-PERFECTION_POWER.title": "Perfection",
 
-  "SARAKTTHECUBE-COLLAPSE_POWER.description": "The first Attack each turn deals additional damage.",
-  "SARAKTTHECUBE-COLLAPSE_POWER.smartDescription": "The first Attack each turn deals [blue]{Amount}[/blue] additional damage.",
+  "SARAKTTHECUBE-COLLAPSE_POWER.description": "#The first Attack each turn deals additional damage.",
+  "SARAKTTHECUBE-COLLAPSE_POWER.smartDescription": "#The first Attack each turn deals [blue]{Amount}[/blue] additional damage.",
   "SARAKTTHECUBE-COLLAPSE_POWER.title": "Collapse",
 
   "SARAKTTHECUBE-TEMPORAL_POWER.description": "#If this exceeds an enemy's HP, lose all *Temporal and deal that much damage to that enemy.",
   "SARAKTTHECUBE-TEMPORAL_POWER.smartDescription": "#If this exceeds an enemy's HP, lose all *Temporal and and deal [blue]{Amount}[/blue] damage to that enemy",
   "SARAKTTHECUBE-TEMPORAL_POWER.title": "Temporal",
 
-  "SARAKTTHECUBE-REFRACTION_POWER.description": "When you take *Unblocked attack damage, spend ALL *Refraction to deal that much damage to the attacker.",
-  "SARAKTTHECUBE-REFRACTION_POWER.smartDescription": "When you take *Unblocked attack damage, spend ALL *Refraction to deal [blue]{Amount}[/blue] damage to the attacker.",
+  "SARAKTTHECUBE-REFRACTION_POWER.description": "#When you take *Unblocked attack damage, spend ALL *Refraction to deal that much damage to the attacker.",
+  "SARAKTTHECUBE-REFRACTION_POWER.smartDescription": "#When you take *Unblocked attack damage, spend ALL *Refraction to deal [blue]{Amount}[/blue] damage to the attacker.",
   "SARAKTTHECUBE-REFRACTION_POWER.title": "Refraction"
 }

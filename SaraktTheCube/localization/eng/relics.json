@@ -3,7 +3,6 @@
   "SARAKTTHECUBE-GRAVITY_LENS.flavor": "[red]All things converge towards perfection.\nUsually toward me.[/red]",
   "SARAKTTHECUBE-GRAVITY_LENS.title": "Gravity Lens",
 
-
   "SARAKTTHECUBE-TEMPORAL_CROWN.description": "#Whenever you draw a card, gain [blue]{TemporalPower}[/blue] *Temporal.",
   "SARAKTTHECUBE-TEMPORAL_CROWN.flavor": "[red]You may have this.\nI shall craft a bigger one.[/red]",
   "SARAKTTHECUBE-TEMPORAL_CROWN.title": "Temporal Crown",
@@ -13,11 +12,11 @@
   "SARAKTTHECUBE-SHINY_CUBE.title": "Shiny Cube",
 
   "SARAKTTHECUBE-PRISMATIC_SHELL.description": "#Whenever you fully *Block an attack, gain *Refraction equal to half the *Blocked damage.",
-  "SARAKTTHECUBE-PRISMATIC_SHELL.flavor": "[red]Placeholder Text[/red]",
+  "SARAKTTHECUBE-PRISMATIC_SHELL.flavor": "[red]It reflects every flaw it sees.\nIt has never reflected me.[/red]",
   "SARAKTTHECUBE-PRISMATIC_SHELL.title": "Prismatic Shell",
 
   "SARAKTTHECUBE-COSMIC_KNOT.description": "#Upon pickup, choose [blue]4[/blue] cards in your *Deck. Enchant them with *Entangled.\nA random card in each card reward is enchanted with *Entangled.",
-  "SARAKTTHECUBE-COSMIC_KNOT.flavor": "[red][/red]",
+  "SARAKTTHECUBE-COSMIC_KNOT.flavor": "[red]I tied these together myself.\nReality kept slipping loose.[/red]",
   "SARAKTTHECUBE-COSMIC_KNOT.title": "Cosmic Knot",
 
   "SARAKTTHECUBE-ECHO_SHARD.description": "#The first *Attack you play each turn is replayed at the end of your turn against a random enemy.",
@@ -25,14 +24,14 @@
   "SARAKTTHECUBE-ECHO_SHARD.title": "Echo Shard",
 
   "SARAKTTHECUBE-TEMPORAL_ANCHOR.description": "#Upon pickup, add [blue]1[/blue] *Timewarp *Keystone to your *Deck.",
-  "SARAKTTHECUBE-TEMPORAL_ANCHOR.flavor": "[red][/red]",
+  "SARAKTTHECUBE-TEMPORAL_ANCHOR.flavor": "[red]Time drifts.\nLesser minds drift with it.[/red]",
   "SARAKTTHECUBE-TEMPORAL_ANCHOR.title": "Temporal Anchor",
 
   "SARAKTTHECUBE-STAR_SEED.description": "#Upon pickup, choose up to [blue]4[/blue] cards in your *Deck. Enchant them with *Dormant.",
-  "SARAKTTHECUBE-STAR_SEED.flavor": "",
+  "SARAKTTHECUBE-STAR_SEED.flavor": "[red]Do not mistake dormancy for weakness.\nPerfection takes root quietly.[/red]",
   "SARAKTTHECUBE-STAR_SEED.title": "Star Seed",
 
   "SARAKTTHECUBE-GRAVITY_SLINGSHOT.description": "#After you play a card that costs [blue]2[/blue] or more, the next card you play that costs [blue]0[/blue] gains *Replay [blue]1[/blue] this combat.",
-  "SARAKTTHECUBE-GRAVITY_SLINGSHOT.flavor": "",
+  "SARAKTTHECUBE-GRAVITY_SLINGSHOT.flavor": "[red]Momentum is merely obedience...\nWith extra enthusiasm...[/red]",
   "SARAKTTHECUBE-GRAVITY_SLINGSHOT.title": "Gravity Slingshot"
 }

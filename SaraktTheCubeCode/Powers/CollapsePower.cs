@@ -54,13 +54,10 @@ public sealed class CollapsePower : SaraktTheCubePower
 
     public override async Task AfterPlayerTurnStartLate(PlayerChoiceContext choiceContext, Player player)
     {
-        if (Owner == player.Creature)
-        {
-            Data data = GetInternalData<Data>();
-            data.UsedThisTurn = false;
-            data.ActiveCommand = null;
-            data.CommandToConsume = null;
-        }
+        Data data = GetInternalData<Data>();
+        data.UsedThisTurn = false;
+        data.ActiveCommand = null;
+        data.CommandToConsume = null;
     }
 
     public override Task BeforeAttack(AttackCommand command)

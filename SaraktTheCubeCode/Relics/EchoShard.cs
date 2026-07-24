@@ -80,7 +80,7 @@ public sealed class EchoShard : SaraktTheCubeRelic
 
         Flash();
 
-        CardModel dupe = cardToReplay.CreateDupe();
+        CardModel dupe = cardToReplay.CreateDupe(Owner);
 
         _isReplaying = true;
         try

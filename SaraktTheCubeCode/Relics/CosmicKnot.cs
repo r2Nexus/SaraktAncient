@@ -16,7 +16,7 @@ namespace SaraktTheCube.SaraktTheCubeCode.Relics;
 [Pool(typeof(SharedRelicPool))]
 public sealed class CosmicKnot : SaraktTheCubeRelic
 {
-    private const int EntangleCount = 4;
+    private const int EntangleCount = 2;
 
     public override RelicRarity Rarity => RelicRarity.Ancient;
 
@@ -28,14 +28,14 @@ public sealed class CosmicKnot : SaraktTheCubeRelic
     {
         CardSelectorPrefs prefs = new(
             CardSelectorPrefs.EnchantSelectionPrompt,
-            EntangleCount);
+            0,EntangleCount);
 
         Entangled entangled = ModelDb.Enchantment<Entangled>();
 
         foreach (CardModel card in await CardSelectCmd.FromDeckForEnchantment(
                      Owner,
                      entangled,
-                     EntangleCount,
+                     1,
                      prefs))
         {
             CardCmd.Enchant(

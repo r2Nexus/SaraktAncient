@@ -26,14 +26,14 @@ public sealed class StarSeed : SaraktTheCubeRelic
     {
         CardSelectorPrefs prefs = new(
             CardSelectorPrefs.EnchantSelectionPrompt,
-            DormantCount);
+            0,DormantCount);
 
         Dormant dormant = ModelDb.Enchantment<Dormant>();
 
         foreach (CardModel card in await CardSelectCmd.FromDeckForEnchantment(
                      Owner,
                      dormant,
-                     DormantCount,
+                     1,
                      prefs))
         {
             CardCmd.Enchant(

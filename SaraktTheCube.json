@@ -3,7 +3,7 @@
   "name": "Sarakt the Celestial Sovereign",
   "author": "lovecMC",
   "description": "Adds Sarakt, a custom Ancient.\nEntangled icon by Erebus Blacklock",
-  "version": "v0.5.3",
+  "version": "v0.5.4",
   "has_pck": true,
   "has_dll": true,
   "dependencies": [

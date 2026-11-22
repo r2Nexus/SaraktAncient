@@ -27,11 +27,11 @@
   "SARAKTTHECUBE-TEMPORAL_ANCHOR.flavor": "[red]Time drifts.\nLesser minds drift with it.[/red]",
   "SARAKTTHECUBE-TEMPORAL_ANCHOR.title": "Temporal Anchor",
 
-  "SARAKTTHECUBE-STAR_SEED.description": "#Upon pickup, choose up to [blue]4[/blue] cards in your *Deck. Enchant them with *Dormant.",
+  "SARAKTTHECUBE-STAR_SEED.description": "#Upon pickup, choose [blue]4[/blue] cards in your *Deck. Enchant them with *Dormant.\nAt the start of each turn, draw [blue]1[/blue] additional card.",
   "SARAKTTHECUBE-STAR_SEED.flavor": "[red]Do not mistake dormancy for weakness.\nPerfection takes root quietly.[/red]",
   "SARAKTTHECUBE-STAR_SEED.title": "Star Seed",
 
-  "SARAKTTHECUBE-GRAVITY_SLINGSHOT.description": "#After you play a card that costs [blue]2[/blue] or more, the next card you play that costs [blue]0[/blue] gains *Replay [blue]1[/blue] this combat.",
+  "SARAKTTHECUBE-GRAVITY_SLINGSHOT.description": "#After you play a card that costs [blue]2[/blue] {energyPrefix:energyIcons(1)} or more, the next card you play that costs [blue]0[/blue] {energyPrefix:energyIcons(1)} gains *Replay [blue]1[/blue] this combat.",
   "SARAKTTHECUBE-GRAVITY_SLINGSHOT.flavor": "[red]Momentum is merely obedience...\nWith extra enthusiasm...[/red]",
   "SARAKTTHECUBE-GRAVITY_SLINGSHOT.title": "Gravity Slingshot"
 }

@@ -11,7 +11,7 @@
   "SARAKTTHECUBE-SHINY_CUBE.flavor": "[red]Perfect in every way.\nJust like me.[/red]",
   "SARAKTTHECUBE-SHINY_CUBE.title": "Shiny Cube",
 
-  "SARAKTTHECUBE-PRISMATIC_SHELL.description": "#Whenever you fully *Block an attack, gain *Refraction equal to half the *Blocked damage.",
+  "SARAKTTHECUBE-PRISMATIC_SHELL.description": "#Whenever you fully *Block an attack, gain *Refraction equal to half the *Blocked damage.\nAt the end of your turn, gain [blue]4[/blue] *Block.",
   "SARAKTTHECUBE-PRISMATIC_SHELL.flavor": "[red]It reflects every flaw it sees.\nIt has never reflected me.[/red]",
   "SARAKTTHECUBE-PRISMATIC_SHELL.title": "Prismatic Shell",
 

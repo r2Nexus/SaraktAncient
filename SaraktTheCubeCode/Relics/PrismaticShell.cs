@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -61,5 +62,15 @@ public sealed class PrismaticShell : SaraktTheCubeRelic
             Owner.Creature,
             null,
             damageToStore);
+    }
+    
+    public override async Task BeforeSideTurnEnd(
+        PlayerChoiceContext choiceContext,
+        CombatSide side,
+        IEnumerable<Creature> participants)
+    {
+        if (!participants.Contains<Creature>(Owner.Creature))
+            return;
+        await CreatureCmd.GainBlock(Owner.Creature, 4, ValueProp.Unpowered, null);
     }
 }

@@ -1,6 +1,4 @@
 ﻿using BaseLib.Utils;
-using MegaCrit.Sts2.Core.Combat;
-using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
@@ -29,32 +27,30 @@ public sealed class EchoShard : SaraktTheCubeRelic
         return Task.CompletedTask;
     }
 
-    public override Task AfterCardPlayed(
+    public override async Task AfterCardPlayed(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
         if (_isReplaying)
-            return Task.CompletedTask;
+            return;
 
         if (_firstAttackThisTurn != null)
-            return Task.CompletedTask;
+            return;
 
         CardModel card = cardPlay.Card;
 
         if (card.Owner != Owner)
-            return Task.CompletedTask;
+            return;
 
         if (card.Type != CardType.Attack)
-            return Task.CompletedTask;
+            return;
 
         // This prevents Echo Shard from storing its own replay, Mayhem-style plays,
         // and similar automatic effects.
         if (cardPlay.IsAutoPlay)
-            return Task.CompletedTask;
+            return;
 
         _firstAttackThisTurn = card;
-
-        return Task.CompletedTask;
     }
 
     public override async Task AfterAutoPostPlayPhaseEntered(
@@ -109,8 +105,8 @@ public sealed class EchoShard : SaraktTheCubeRelic
 
         if (enemies.Count == 0)
             return null;
-
-        return enemies[Random.Shared.Next(enemies.Count)];
+        
+        return Owner.RunState.Rng.CombatTargets.NextItem(enemies);
     }
 
     private static bool NeedsEnemyTarget(CardModel card)

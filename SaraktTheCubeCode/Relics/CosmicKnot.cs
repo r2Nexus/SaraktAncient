@@ -16,7 +16,7 @@ namespace SaraktTheCube.SaraktTheCubeCode.Relics;
 [Pool(typeof(SharedRelicPool))]
 public sealed class CosmicKnot : SaraktTheCubeRelic
 {
-    private const int EntangleCount = 2;
+    private const int EntangleCount = 4;
 
     public override RelicRarity Rarity => RelicRarity.Ancient;
 
@@ -46,38 +46,37 @@ public sealed class CosmicKnot : SaraktTheCubeRelic
             CardCmd.Preview(card);
         }
     }
-
-    public override bool TryModifyCardRewardOptionsLate(
-        Player player,
-        List<CardCreationResult> cardRewards,
-        CardCreationOptions options)
-    {
-        if (player != Owner)
-            return false;
-
-        Entangled canonicalEntangled = ModelDb.Enchantment<Entangled>();
-
-        List<CardCreationResult> validRewards = cardRewards
-            .Where(result => canonicalEntangled.CanEnchant(result.Card))
-            .ToList();
-
-        if (validRewards.Count == 0)
-            return false;
-
-        CardCreationResult? pickedReward = Owner.RunState.Rng.Niche
-            .NextItem(validRewards);
-
-        if (pickedReward == null)
-            return false;
-
-        CardModel card = Owner.RunState.CloneCard(pickedReward.Card);
-
-        CardCmd.Enchant<Entangled>(
-            card,
-            1m);
-
-        pickedReward.ModifyCard(card, this);
-
-        return true;
-    }
+    // public override bool TryModifyCardRewardOptionsLate(
+    //     Player player,
+    //     List<CardCreationResult> cardRewards,
+    //     CardCreationOptions options)
+    // {
+    //     if (player != Owner)
+    //         return false;
+    //
+    //     Entangled canonicalEntangled = ModelDb.Enchantment<Entangled>();
+    //
+    //     List<CardCreationResult> validRewards = cardRewards
+    //         .Where(result => canonicalEntangled.CanEnchant(result.Card))
+    //         .ToList();
+    //
+    //     if (validRewards.Count == 0)
+    //         return false;
+    //
+    //     CardCreationResult? pickedReward = Owner.RunState.Rng.Niche
+    //         .NextItem(validRewards);
+    //
+    //     if (pickedReward == null)
+    //         return false;
+    //
+    //     CardModel card = Owner.RunState.CloneCard(pickedReward.Card);
+    //
+    //     CardCmd.Enchant<Entangled>(
+    //         card,
+    //         1m);
+    //
+    //     pickedReward.ModifyCard(card, this);
+    //
+    //     return true;
+    // }
 }
